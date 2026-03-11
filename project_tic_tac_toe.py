@@ -1,4 +1,5 @@
-#tic tac toe by gilad zer
+#tic tac toe
+# by gilad zer
 
 import random
 
@@ -43,7 +44,6 @@ def game_table(board_mtrx):
 
 def vs_computer(board, current_player):
     while True:
-        # computer_play = random.randint(1, 9)
         max_places = len(board) * len(board[0])
         computer_play = random.randint(1, max_places)
         if enter_mtrx(board, computer_play, current_player):
@@ -129,9 +129,9 @@ def winner(board):
     return None
 
 def tie(board):
-    for x in board:
-        for y in x:
-            if y == " ":
+    for row in board:
+        for block in row:
+            if block == " ":
                 return False
     return True
 
