@@ -18,7 +18,7 @@ def main_loop(board, is_vs_computer, player_1_name, player_2_name, player_1_symb
         else:
             player_turn(board, current_player, player_name)
 
-        if winner(board):
+        if winner(board) != None:
             print(f"the winner is {player_name} - {current_player}. congratulations! :)")
             game_table(board)
             break
@@ -173,7 +173,7 @@ if __name__ == '__main__':
             [" ", " ", " "]
         ]
         main_loop(game_board, choice, player_1_name, player_2_name, player_1_symbol, player_2_symbol)
-        play_again = input("play again? (y/n) ").upper()
+        play_again = input("press y to play again. press any other key to finish ").upper()
         if play_again != "Y":
             print("thank you for playing! good bye")
             break
